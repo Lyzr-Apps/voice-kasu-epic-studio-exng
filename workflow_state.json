@@ -1,0 +1,43 @@
+{
+  "agents": {
+    "Voice Lead Screening Agent": {
+      "agent_id": "6997eeacb7c40f3363d6e1c2",
+      "agent_type": "voice",
+      "is_voice": true,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "response_schema_file": "response_schemas/voice_lead_screening_agent_response.json"
+    },
+    "CRM Lead Logger Agent": {
+      "agent_id": "6997eed06b66b31c8b97614f",
+      "agent_type": "json",
+      "is_voice": false,
+      "voice_config": null,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "response_schema_file": "response_schemas/crm_lead_logger_agent_response.json"
+    },
+    "Call Analytics Agent": {
+      "agent_id": "6997eed0198ee3dea8b19b0c",
+      "agent_type": "json",
+      "is_voice": false,
+      "voice_config": null,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "response_schema_file": "response_schemas/call_analytics_agent_response.json"
+    }
+  },
+  "workflow_created": true,
+  "total_agents": 3,
+  "voice_agents": ["6997eeacb7c40f3363d6e1c2"],
+  "text_agents": ["6997eed06b66b31c8b97614f", "6997eed0198ee3dea8b19b0c"]
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Call Analytics Agent",
+  "agent_id": "6997eed0198ee3dea8b19b0c",
+  "description": "Analyzes stored call and lead records to generate summaries of call volumes, qualified vs. unqualified lead ratios, top inquiry sources, popular property types, and average budget ranges.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_calls": "string",
+    "qualified_leads": "string",
+    "unqualified_leads": "string",
+    "qualification_rate": "string",
+    "top_source": "string",
+    "source_breakdown": "string",
+    "property_interest_breakdown": "string",
+    "budget_distribution": "string",
+    "business_hours_calls": "string",
+    "after_hours_calls": "string",
+    "priority_distribution": "string",
+    "key_insights": "string",
+    "recommendations": "string"
+  },
+  "example_response": {
+    "total_calls": "sample string",
+    "qualified_leads": "sample string",
+    "unqualified_leads": "sample string",
+    "qualification_rate": "sample string",
+    "top_source": "sample string",
+    "source_breakdown": "sample string",
+    "property_interest_breakdown": "sample string",
+    "budget_distribution": "sample string",
+    "business_hours_calls": "sample string",
+    "after_hours_calls": "sample string",
+    "priority_distribution": "sample string",
+    "key_insights": "sample string",
+    "recommendations": "sample string"
+  }
+}

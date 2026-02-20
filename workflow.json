@@ -1,0 +1,96 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Inbound Call / User Action",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_agent",
+        "type": "Agent",
+        "label": "Voice Lead Screening Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6997eeacb7c40f3363d6e1c2",
+        "agent_type": "voice",
+        "model": "gpt-4.1",
+        "provider": "openai"
+      },
+      {
+        "id": "crm_agent",
+        "type": "Agent",
+        "label": "CRM Lead Logger Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6997eed06b66b31c8b97614f",
+        "agent_type": "json",
+        "model": "gpt-4.1",
+        "provider": "openai"
+      },
+      {
+        "id": "analytics_agent",
+        "type": "Agent",
+        "label": "Call Analytics Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6997eed0198ee3dea8b19b0c",
+        "agent_type": "json",
+        "model": "gpt-4.1",
+        "provider": "openai"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Results Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "voice_agent" },
+      { "source": "voice_agent", "target": "crm_agent" },
+      { "source": "input_node", "target": "analytics_agent" },
+      { "source": "crm_agent", "target": "output_node" },
+      { "source": "analytics_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "name": "Voice Lead Screening Agent",
+      "agent_id": "6997eeacb7c40f3363d6e1c2",
+      "type": "voice",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "voice_config": { "initiator": "human", "message": "", "language": "English", "voice": "sage" },
+      "image_output_config": null,
+      "file_output": false,
+      "tools": []
+    },
+    {
+      "name": "CRM Lead Logger Agent",
+      "agent_id": "6997eed06b66b31c8b97614f",
+      "type": "json",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false,
+      "tools": []
+    },
+    {
+      "name": "Call Analytics Agent",
+      "agent_id": "6997eed0198ee3dea8b19b0c",
+      "type": "json",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false,
+      "tools": []
+    }
+  ]
+}

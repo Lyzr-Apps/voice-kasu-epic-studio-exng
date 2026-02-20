@@ -1,0 +1,38 @@
+{
+  "agent_name": "CRM Lead Logger Agent",
+  "agent_id": "6997eed06b66b31c8b97614f",
+  "description": "Takes structured lead data from completed voice calls, classifies leads as qualified or unqualified based on screening criteria, and prepares formatted payload for Propflo CRM logging via Mcube integration.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "lead_name": "string",
+    "phone": "string",
+    "email": "string",
+    "property_interest": "string",
+    "budget_range": "string",
+    "timeline": "string",
+    "source": "string",
+    "qualification_status": "string",
+    "qualification_reasoning": "string",
+    "priority": "string",
+    "tags": "string",
+    "crm_payload_status": "string",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "lead_name": "sample string",
+    "phone": "sample string",
+    "email": "sample string",
+    "property_interest": "sample string",
+    "budget_range": "sample string",
+    "timeline": "sample string",
+    "source": "sample string",
+    "qualification_status": "sample string",
+    "qualification_reasoning": "sample string",
+    "priority": "sample string",
+    "tags": "sample string",
+    "crm_payload_status": "sample string",
+    "timestamp": "sample string"
+  }
+}

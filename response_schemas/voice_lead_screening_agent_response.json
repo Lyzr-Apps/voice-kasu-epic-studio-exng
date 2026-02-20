@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Lead Screening Agent",
+  "agent_id": "6997eeacb7c40f3363d6e1c2",
+  "description": "Conducts inbound voice conversations with callers for Kasu Assets Development Pvt Ltd, greets with company branding, adapts tone for business/after-hours, asks structured screening questions, captures lead data.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
